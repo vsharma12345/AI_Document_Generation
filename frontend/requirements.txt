@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+crewai
+openai
+langchain-openai
+python-docx
+mistune
+python-dotenv
+pydantic
+httpx
+aiofiles
